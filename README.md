@@ -27,3 +27,8 @@
 **Put It All Together**
 
 11. Respond and recover from a data breach (capstone)
+
+
+## Detailed write-ups
+- Lab 6: [Firewall as Code with Terraform](https://github.com/Moonar-png/firewall-as-code-terraform)
+- Lab 11: [Cloud Incident Response and Recovery](https://github.com/Moonar-png/cloud-incident-response-recovery)
